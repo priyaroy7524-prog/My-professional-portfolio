@@ -25,6 +25,9 @@ export const metadata: Metadata = {
     default: "Priya Roy | Full Stack Developer",
     template: "%s | Priya Roy",
   },
+   verification: {
+    google: "ABC123XYZ",
+  },
   description:
     "Professional portfolio of Priya Roy, Full Stack MERN Developer skilled in Next.js, React.js, Node.js, Express.js and MongoDB. Explore my projects, experience and technical skills.",
 };
